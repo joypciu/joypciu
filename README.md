@@ -74,7 +74,7 @@ Nothing in that diagram calls an external API. The models are small, quantized, 
   </tr>
 </table>
 
-More: [academic-research-assistant](https://github.com/joypciu/academic-research-assistant) (RAG over papers with section-aware citations) · [sports_data_real_time_fetch](https://github.com/joypciu/sports_data_real_time_fetch) (live odds ingestion) · [smart_auth_with_kubernate_redis](https://github.com/joypciu/smart_auth_with_kubernate_redis) (JWT/OAuth with Redis rate limits on Kubernetes)
+More: [Plex](https://github.com/joypciu/mcp-gguf-agent) (self-improving agent swarm on local GGUF models) · [academic-research-assistant](https://github.com/joypciu/academic-research-assistant) (RAG over papers with section-aware citations) · [sports_data_real_time_fetch](https://github.com/joypciu/sports_data_real_time_fetch) (live odds ingestion) · [smart_auth_with_kubernate_redis](https://github.com/joypciu/smart_auth_with_kubernate_redis) (JWT/OAuth with Redis rate limits on Kubernetes)
 
 **In progress, not public yet:** **Minnow**, an offline English / Bangla / Banglish assistant for an 8 GB laptop, and **Ember**, a CPU vision-agent model trained from scratch.
 
