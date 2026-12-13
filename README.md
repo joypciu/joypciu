@@ -1,7 +1,7 @@
 <h1 align="center">Md. Usman Gani Joy</h1>
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=780&lines=Backend+Engineer+%C2%B7+AI+%2F+ML+%26+Data+Science;Building+AI%2FML-backed+APIs+%26+Data+Pipelines;FastAPI+%C2%B7+Redis+%C2%B7+PostgreSQL+%C2%B7+Playwright;IEEE+Access+Peer+Reviewer+%2854+reviews%29;Published+in+Springer+%C2%B7+Elsevier+%C2%B7+IEEE+Access" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=780&lines=Backend+%26+Machine+Learning+Engineer;Document+AI+%C2%B7+On-device+LLM+agents+%C2%B7+Data+pipelines;FastAPI+%C2%B7+llama.cpp+%C2%B7+OCR+%C2%B7+PostgreSQL+%C2%B7+Kubernetes;IEEE+Access+Peer+Reviewer+%2858+reviews%29;Published+in+Springer+%C2%B7+Elsevier+%C2%B7+IEEE+Access+%C2%B7+T%26F" alt="Typing SVG" /></a>
 </p>
 
 <p align="center">
@@ -15,11 +15,17 @@
   <a href="https://orcid.org/0009-0003-9498-3828"><img src="https://img.shields.io/badge/ORCID-0009--0003--9498--3828-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" /></a>
   <a href="https://www.scopus.com/authid/detail.uri?authorId=59147592400"><img src="https://img.shields.io/badge/Scopus-Author-E9711C?style=for-the-badge&logo=elsevier&logoColor=white" /></a>
   <a href="https://www.webofscience.com/wos/author/record/KGM-1915-2024"><img src="https://img.shields.io/badge/Web_of_Science-ResearcherID-00629B?style=for-the-badge&logo=clarivate&logoColor=white" /></a>
+  <a href="https://huggingface.co/ujoy"><img src="https://img.shields.io/badge/Hugging%20Face-ujoy-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" /></a>
+  <a href="https://www.kaggle.com/joy11117"><img src="https://img.shields.io/badge/Kaggle-joy11117-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" /></a>
   <a href="mailto:usmanjoycse@gmail.com"><img src="https://img.shields.io/badge/Email-usmanjoycse%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://joy-resume.vercel.app"><img src="https://img.shields.io/badge/Portfolio-joy--resume.vercel.app-00C7B7?style=for-the-badge&logo=vercel&logoColor=white" /></a>
 </p>
 
-Backend/data engineer specializing in **AI/ML-backed APIs**, **scalable data pipelines**, and **production automation**. Published in **Springer**, **Elsevier**, and **IEEE Access**; IEEE Access peer reviewer. Strong in **Python**, **FastAPI**, **Redis**, **PostgreSQL**, **Playwright**, and **CI/CD**.
+<p align="center">
+  Dhaka, Bangladesh · +880 1521-325162 · <a href="https://github.com/joypciu">github.com/joypciu</a>
+</p>
+
+Backend and machine learning engineer shipping **document AI**, **on-device LLM agents**, and **real-time data pipelines** in banking and sports-data systems. At United Commercial Bank I build OCR pipelines and CPU-only assistants that keep customer data on premises. Published in **Springer**, **Elsevier**, **IEEE Access**, and **Taylor & Francis**; **58 verified peer reviews**.
 
 ---
 
@@ -32,16 +38,17 @@ Backend/data engineer specializing in **AI/ML-backed APIs**, **scalable data pip
   <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
   <img src="https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
 </p>
 <p align="center">
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
   <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
-  <img src="https://img.shields.io/badge/FAISS-005CED?style=for-the-badge&logo=meta&logoColor=white" />
+  <img src="https://img.shields.io/badge/llama.cpp-FF6B00?style=for-the-badge&logo=meta&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/PaddleOCR-0066FF?style=for-the-badge&logo=opencv&logoColor=white" />
   <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
-  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
 </p>
 
 ---
@@ -51,10 +58,10 @@ Backend/data engineer specializing in **AI/ML-backed APIs**, **scalable data pip
 ```
 💼 Day job     Backend Engineer – AI, ML & Data Science @ United Commercial Bank PLC
 🛠 Previous    Data Engineer @ Eternity Labs · ML & AI Consultant @ Automation LAB
-🔭 Research    Adaptive SSL · Forecasting · Bangla NLP · XAI · RAG systems
-📝 Reviewing   IEEE Access · IEEE TCSS · IJEST · 54 completed reviews
-🏆 Published   9 works · Springer · Elsevier · IEEE Access · 1 book chapter
-⚡ Focus       AI/ML-backed APIs · data pipelines · production automation · CI/CD
+🔭 Research    Adaptive SSL · Forecasting · Bangla NLP · XAI · On-device agents
+📝 Reviewing   58 verified reviews · IEEE Access (52) · TAC · Scientific Reports · TCSS · IJEST
+🏆 Published   6 journal articles · 1 Springer chapter · 2 preprints
+⚡ Focus       Document AI · CPU LLM agents · real-time pipelines · Bangla / Banglish
 ```
 
 ---
@@ -63,57 +70,64 @@ Backend/data engineer specializing in **AI/ML-backed APIs**, **scalable data pip
 
 ### Backend Engineer – AI, ML & Data Science
 
-**United Commercial Bank PLC**, Gulshan Head Office, Dhaka | _July 2026 – Present_ · Full-time, Onsite
+**United Commercial Bank PLC**, Digital Technology & Innovation, Gulshan Head Office, Dhaka | _July 2026 – Present_ · Full-time, Onsite
 
-- Joining the AI & Data Science team to build backend services that integrate ML models into banking applications
-- Developing data pipelines and model-serving APIs aligned with compliance standards
+- Built a document AI pipeline (PaddleOCR, MinerU) for the SME loan workflow that has processed **14,000+** loan applications, cheques, and forms at **80%+** field-level accuracy
+- Built a hybrid MinerU + RapidOCR pipeline for insurance documents that raised field-level accuracy from **78.6% to 90.7%** on about 1,000 validated documents
+- Delivered credit-card booklet OCR for loan-origination import: **96.6%** of fields correct, **34/34** acceptance checks passed
+- Built an on-premises banking assistant that runs fully on CPU (LangGraph, llama.cpp) with guest, customer-chat, and staff-console modes, local RAG, and read-only mobile-wallet tools
+- Built a fast question router (**19–82 ms** vs ~33 s, 40/40 cases, zero false accepts) and an offline English / Bangla / Banglish voice router (800/800 inputs routed correctly)
+- Set up automated checks across chat and OCR, kept customer data out of version control, QA-tested loan backends, and built a nano-loan portfolio KPI exporter (React, Vite)
 
-### Data Engineer
+### Data Engineer – Real-Time Sports Data & Analytics
 
 **Eternity Labs**, Chattogram, Bangladesh | _Jun 2025 – July 2026_ · Full-time, Hybrid
 
-- Built **Patchright** automation pipelines for real-time sportsbook data (Bet365, FanDuel, BetOnline), intercepting REST APIs via CDP for odds, props, and live in-play feeds
-- Designed multi-worker scraping (**4 systemd workers/book**) with **Redis**; deployed **FastAPI** services behind **Nginx** on VPS with **GitHub Actions CI/CD**
-- Shipped **NCAAB prediction system** (5 models, 70% faster collection) and **Bet Tracking API** with auto-settlement (ESPN, DuckDB/SQLite); Discord bot with fuzzy matching and AI insights
+- Built real-time ingestion for live odds, player statistics, and in-play data with Playwright, Selenium, and Chrome DevTools Protocol capture
+- Designed a distributed collector: **4 workers per source**, Redis coordination, FastAPI behind Nginx, GitHub Actions and systemd deploys
+- Built a PostgreSQL entity-mapping service (`pg_trgm`) covering **423K+ players**, **73K+ teams**, and **921 leagues** across 33 sports and 326 sportsbooks, with Redis lookups
+- Migrated the odds platform from SQLite to **PostgreSQL 17** with Alembic, and cut dashboard initial load by about **90%** with on-demand line fetching
+- Shipped an NCAAB ensemble (5 models, collection **70%** faster) on a 26-worker Gunicorn service, plus a DuckDB stats pipeline (22+ leagues, refresh every 35 s) and an auto-grading bet-settlement API
 
 ### Machine Learning & AI Consultant
 
 **Automation LAB**, Chittagong, Bangladesh | _Feb 2023 – May 2025_ · Full-time, Remote
 
-- Built and optimized ML models for industry clients; provided AI consultation for predictive applications
-- **Stack:** Python, TensorFlow, Keras, PyTorch, Scikit-learn
+- Built churn models (Keras) with explainable AI so client teams could see which factors drove each risk score
+- Developed time-series forecasts (Random Forest, LightGBM) and reusable pipelines for cleaning, features, cross-validation, and tuning
+- **Stack:** Python, TensorFlow, Keras, PyTorch, Scikit-learn, LightGBM
 
 ### .NET Web Developer (Intern)
 
 **Alchemy Software Limited**, Chittagong, Bangladesh | _Nov 2020 – Jan 2021_
 
-- Developed **ASP.NET Core** Web APIs and optimized SQL Server / Entity Framework data access
+- Built REST APIs with **ASP.NET Core**, C#, Entity Framework, and SQL Server
 
 ### Peer Reviewer
 
-**IEEE Access · IEEE Trans. Computational Social Systems · IJEST** | _2024 – Present_
+**IEEE Access · Theoretical and Applied Climatology · Scientific Reports · Archives of Computational Methods in Engineering · IEEE TCSS · IJEST** | _2024 – Present_
 
-- **54 completed reviews** across ML, AI systems, and data science venues
+- **58 verified reviews** on ORCID, including **52** for IEEE Access
 
 ---
 
 ## Academic Background
 
-- **M.S. in CSE** — East Delta University (2022–2024) | CGPA **3.83 / 4.00**
-- **B.S. in CSE** — Port City International University (2016–2020) | CGPA **3.86 / 4.00**
-- **HSC** — Hajera-Taju Degree College (2013–2015) | GPA **4.42 / 5.00**
-- **SSC** — Chittagong Govt. School (2012–2013) | GPA **5.00 / 5.00**
+- **M.Sc. in CSE** — East Delta University (2022–2024) | CGPA **3.83 / 4.00**
+- **B.Sc. in CSE** — Port City International University (2016–2020) | CGPA **3.86 / 4.00**
+- **HSC** — Hazera-Taju University College (2015) | GPA **4.42 / 5.00**
+- **SSC** — Chittagong Government High School (2013) | GPA **5.00 / 5.00**
 
 ---
 
 ## Research Focus
 
-- **Semi-Supervised Learning** with adaptive uncertainty calibration and dynamic labeling
-- **Attention & forecasting** for climate, energy, and resource time series
-- **Hybrid churn models** with Explainable AI for retention decision support
-- **Bangla NLP** — fake news detection, classification, and LLM fine-tuning
-- **RAG pipelines** for research document analysis (Gemini, FAISS, LangChain)
-- **Production automation** — testing frameworks, CI/CD, and deployable AI APIs
+- **Semi-supervised learning** with adaptive uncertainty calibration and dynamic labeling
+- **Attention and forecasting** for climate, energy, and resource time series
+- **Hybrid churn models** with explainable AI for retention decisions
+- **Bangla NLP** — fake news detection, classification, sentiment, and LLM fine-tuning
+- **Document AI and RAG** — OCR pipelines, section-aware research assistants, on-device agents
+- **Small models on CPU** — llama.cpp, GGUF, speech, and tool-using agents for Bangla, Banglish, and English
 
 ---
 
@@ -133,12 +147,12 @@ Backend/data engineer specializing in **AI/ML-backed APIs**, **scalable data pip
    _e-Prime (Elsevier), 2025_ · Joy, Kabir, Farhad & Islam  
    [Article](https://doi.org/10.1016/j.prime.2025.101070)
 
-4. **Comparative analysis of Bangla news classification: fake news detection and multiclass classification**  
-   _International Journal of Computers and Applications, 2025_ · Barua, Rahman & Joy  
+4. **Comparative analysis of Bangla news classification: fake news detection and multiclass classification using BERT and FastText**  
+   _International Journal of Computers and Applications (Taylor & Francis), 2025_ · Barua, Rahman & Joy  
    [Paper](https://doi.org/10.1080/1206212X.2025.2495288)
 
-5. **Enhancing EV charging infrastructure: predictive analysis with hybrid machine learning models**  
-   _International Journal of Computers and Applications, 2025_ · Islam Raihat, Rahman & Joy  
+5. **Enhancing EV charging infrastructure: predictive analysis with hybrid machine learning model**  
+   _International Journal of Computers and Applications (Taylor & Francis), 2025_ · Islam Raihat, Rahman & Joy  
    [Paper](https://doi.org/10.1080/1206212X.2025.2566059)
 
 6. **A Big Data-Driven Hybrid Model for Enhancing Streaming Service Customer Retention Through Churn Prediction Integrated With Explainable AI**  
@@ -148,12 +162,12 @@ Backend/data engineer specializing in **AI/ML-backed APIs**, **scalable data pip
 ### Book Chapter
 
 - **Attention-Driven Ensemble Learning: Enhancing Diabetes Prediction in Data-Scarce Environments**  
-  Springer, 2025 · Kabir, Joy & Azhar · [Chapter](https://doi.org/10.1007/978-3-032-11335-1_10)
+  Springer CCIS, 2025, pp. 138–151 · Kabir, Joy & Azhar · [Chapter](https://doi.org/10.1007/978-3-032-11335-1_10)
 
 ### Preprints
 
 - **Wavelet-Enhanced Neural ODE and Graph Attention for Interpretable Energy Forecasting** — arXiv, 2025 · [arXiv:2507.10132](https://doi.org/10.48550/ARXIV.2507.10132)
-- **Semi-Supervised Churn Prediction Using Approximate Nearest Neighbors, Graph Propagation and Self-Training** — SSRN preprint, 2025
+- **Semi-Supervised Churn Prediction Using Approximate Nearest Neighbors, Graph Propagation and Attention Mechanisms** — SSRN preprint, 2025 · Joy, Nazib, Rahman, Masoud, Liu & Jeariby
 
 [ORCID](https://orcid.org/0009-0003-9498-3828) · [Scopus](https://www.scopus.com/authid/detail.uri?authorId=59147592400) · [Web of Science](https://www.webofscience.com/wos/author/record/KGM-1915-2024)
 
@@ -161,27 +175,35 @@ Backend/data engineer specializing in **AI/ML-backed APIs**, **scalable data pip
 
 ## Featured Projects
 
-### Production systems
+### On-device agents and document AI
 
-- **[sports_data_real_time_fetch](https://github.com/joypciu/sports_data_real_time_fetch)** — Real-time sports data ingestion and live refresh pipelines  
-  _Python · DuckDB · APIs · systemd_
-- **[advance_testing_ai](https://github.com/joypciu/advance_testing_ai)** — Production testing suite (security/performance, Docker, CI/CD)  
-  _Playwright · Pytest · Docker · GitHub Actions_
-- **[playwright_test](https://github.com/joypciu/playwright_test)** — Playwright UI tests + Jira API + CI/CD  
-  _Playwright · Jira API · QA automation_
-- **[academic-research-assistant](https://github.com/joypciu/academic-research-assistant)** — RAG assistant for PDF research analysis  
-  _Gemini · FAISS · LangChain · Streamlit_
-- **[yolo_fastapi_deploy](https://github.com/joypciu/yolo_fastapi_deploy)** — Deployment-ready object detection API  
+- **Minnow** — Offline CPU assistant for Bangla, Banglish, and English: llama.cpp, sherpa-onnx speech, tools, and a character n-gram language router. Built for an 8 GB laptop with no GPU.
+- **Edge / cpu-agent** — On-premises banking and general CPU agents (LangGraph, llama.cpp, RapidOCR, MiniCPM-OCR) with guest, customer, and staff flows, local RAG, and tiered OCR.
+- **[architecture-guide](https://github.com/joypciu/architecture-guide)** — A small readable agent: instructions, tools, skills, a child prompt, and an observe-only log, answered by MiniCPM5-2B.  
+  _Python · llama.cpp · GGUF_
+- **[slm_ocr_agent](https://github.com/joypciu/slm_ocr_agent)** — Document workspace for questions, field extraction, and OCR progress on a local small model.  
+  _Python · OCR · local inference_
+- **[tinyslm](https://github.com/joypciu/tinyslm)** — From-scratch ~4.4M-parameter model with long-context retrieval, search, and a parallel research swarm.  
+  _Python · small LMs_
+- **Ember** — CPU-first vision-agent language model trained from scratch: byte tokens, a CNN-CTC OCR expert, and compiled tool plans.
+- **Plex** — Self-improving multi-agent swarm (planner, coder, reviewer, research, critic, synthesiser) over a typed message bus, with SQLite and BM25 memory. Built a desktop app on a local 8B GGUF model.
+
+### Data systems and APIs
+
+- **[sports_data_real_time_fetch](https://github.com/joypciu/sports_data_real_time_fetch)** — Real-time sports data ingestion and live refresh.  
+  _Python · DuckDB · APIs_
+- **[bet-tracking-api](https://github.com/joypciu/bet-tracking-api)** — Settlement and tracking API for game, period, and player-prop markets.  
+  _Python · DuckDB_
+- **[smart_auth_with_kubernate_redis](https://github.com/joypciu/smart_auth_with_kubernate_redis)** — JWT and OAuth auth service with Redis rate limiting and Kubernetes deployment.  
+  _FastAPI · PostgreSQL · Redis · Kubernetes_
+- **[yolo_fastapi_deploy](https://github.com/joypciu/yolo_fastapi_deploy)** — Deployment-ready object detection API.  
   _YOLO · FastAPI · Docker_
-- **[smart_auth_with_kubernate_redis](https://github.com/joypciu/smart_auth_with_kubernate_redis)** — Auth service with Redis state and Kubernetes patterns  
-  _FastAPI · Redis · Kubernetes_
+- **[academic-research-assistant](https://github.com/joypciu/academic-research-assistant)** — RAG assistant that compares papers and cites section-aware chunks.  
+  _Gemini · FAISS · LangChain · Streamlit_
+- **[llm_finetune_bangla](https://github.com/joypciu/llm_finetune_bangla)** — LoRA fine-tune of Qwen2.5-0.5B on SentiGOLD for Bangla sentiment.  
+  _Unsloth · LoRA · Qwen_
 
-### Research & NLP
-
-- **[llm_finetune_bangla](https://github.com/joypciu/llm_finetune_bangla)** — Bangla LLM fine-tuning workflow  
-- **[Scientific-Figure-Explorer-with-Gemma](https://github.com/joypciu/Scientific-Figure-Explorer-with-Gemma)** — Interactive paper/figure explorer with RAG  
-
-🌐 Live portfolio & production demos: [joy-resume.vercel.app](https://joy-resume.vercel.app)
+🌐 Portfolio: [joy-resume.vercel.app](https://joy-resume.vercel.app) · Models: [huggingface.co/ujoy](https://huggingface.co/ujoy) · [kaggle.com/joy11117](https://www.kaggle.com/joy11117)
 
 ---
 
@@ -189,12 +211,13 @@ Backend/data engineer specializing in **AI/ML-backed APIs**, **scalable data pip
 
 | Domain | Technologies |
 | --- | --- |
-| **Backend & Data** | Python, FastAPI, PostgreSQL, Redis, DuckDB, SQLite, Nginx, Gunicorn |
-| **Machine Learning** | PyTorch, TensorFlow, Keras, Scikit-learn, LangChain, FAISS |
-| **Testing & QA** | Playwright, Pytest, Selenium, API / E2E / Performance testing |
-| **DevOps** | Docker, GitHub Actions CI/CD, systemd workers, VPS deployments |
-| **Languages** | Python, Java, JavaScript, SQL, C# |
-| **Web** | React, ASP.NET Core, REST APIs |
+| **Backend & Data** | Python, FastAPI, Gunicorn, PostgreSQL, Alembic, Redis, DuckDB, SQLite, Nginx, ETL |
+| **LLMs & Agents** | LangGraph, LangChain, llama.cpp (GGUF), Ollama, RAG, FAISS, LoRA, multi-agent systems |
+| **Document AI** | PaddleOCR, MinerU, RapidOCR, MiniCPM-OCR, PyTorch, TensorFlow, Scikit-learn, LightGBM |
+| **Testing & QA** | Playwright, Pytest, Selenium, CDP, API / E2E testing |
+| **DevOps** | Docker, Kubernetes, GitHub Actions, systemd, VPS deploys |
+| **Languages** | Python, SQL, JavaScript, Java, C# |
+| **Web** | React, Vite, ASP.NET Core, REST APIs |
 
 ---
 
@@ -202,7 +225,7 @@ Backend/data engineer specializing in **AI/ML-backed APIs**, **scalable data pip
 
 - **PostgreSQL for Everybody Specialization** — University of Michigan (2023)
 - **Think in a Redux Way** — 2023
-- **Cross-Platform Mobile App Development** — Government Program (2021–2022)
+- **Cross-Platform Mobile App Development** — Government of Bangladesh (2021–2022)
 - **Google IT Support Specialization** — Coursera (2020)
 
 [View credentials on portfolio →](https://joy-resume.vercel.app)
@@ -217,12 +240,12 @@ Backend/data engineer specializing in **AI/ML-backed APIs**, **scalable data pip
 
 ## Open To
 
-- Backend / AI / data engineering roles building **production ML APIs and pipelines**
-- Research collaboration in **adaptive SSL, forecasting, NLP, and applied ML**
+- Backend, document AI, and on-device agent work: production ML APIs and pipelines
+- Research collaboration in adaptive SSL, forecasting, Bangla NLP, and applied ML
 - Peer review and joint academic publications
 
 **Current:** Backend Engineer – AI, ML & Data Science @ **United Commercial Bank PLC**  
-**IDs:** [ORCID](https://orcid.org/0009-0003-9498-3828) · [Scopus](https://www.scopus.com/authid/detail.uri?authorId=59147592400) · [Web of Science](https://www.webofscience.com/wos/author/record/KGM-1915-2024) · [SciProfiles](https://sciprofiles.com/profile/4516255)
+**IDs:** [ORCID](https://orcid.org/0009-0003-9498-3828) · [Scopus](https://www.scopus.com/authid/detail.uri?authorId=59147592400) · [Web of Science](https://www.webofscience.com/wos/author/record/KGM-1915-2024) · [SciProfiles](https://sciprofiles.com/profile/4516255) · [Hugging Face](https://huggingface.co/ujoy)
 
 ---
 
@@ -279,13 +302,14 @@ Backend/data engineer specializing in **AI/ML-backed APIs**, **scalable data pip
   <a href="mailto:usmanjoycse@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://joy-resume.vercel.app"><img src="https://img.shields.io/badge/Portfolio-00C7B7?style=for-the-badge&logo=vercel&logoColor=white" /></a>
   <a href="https://orcid.org/0009-0003-9498-3828"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" /></a>
+  <a href="https://huggingface.co/ujoy"><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" /></a>
 </p>
 
 ---
 
-[![capsule-render](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling&fontColor=ffffff&fontSize=16&text=Thanks+for+visiting!&desc=Building+AI%2FML-backed+APIs%2C+pipelines%2C+and+automation&descAlignY=70)](https://github.com/kyechan99/capsule-render)
+[![capsule-render](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling&fontColor=ffffff&fontSize=16&text=Thanks+for+visiting!&desc=Document+AI%2C+on-device+agents%2C+and+data+pipelines&descAlignY=70)](https://github.com/kyechan99/capsule-render)
 
-> _"Backend systems, data pipelines, and applied ML — from research papers to production APIs."_
+> _"Document AI, on-device LLM agents, and data pipelines — from research papers to production systems."_
 
 ---
 
